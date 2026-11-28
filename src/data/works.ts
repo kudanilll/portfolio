@@ -43,9 +43,9 @@ export const works: Work[] = [
     id: 3,
     title: "Kupass",
     category: "Android app",
-    href: "https://github.com/kudanilll/kupass",
-    image: "/assets/images/kupass.webp",
-    hoverImage: "/assets/images/background.webp",
+    href: "https://kupass.nielcode.com",
+    image: "/assets/images/kupass-1.webp",
+    hoverImage: "/assets/images/kupass-2.webp",
     hoverBackground: "#182f22",
     description: {
       en: "An open-source password manager built for Android.",
