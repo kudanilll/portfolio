@@ -12,8 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
       images: [
-        `${siteUrl}/assets/images/og-image.png`,
-        `${siteUrl}/assets/images/achmad-daniel.webp`,
+        `${siteUrl}/images/home/og-image.png`,
+        `${siteUrl}/images/home/achmad-daniel.webp`,
       ],
     },
   ];

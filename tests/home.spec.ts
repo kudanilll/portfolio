@@ -69,7 +69,7 @@ test("home page exposes core SEO tags", async ({ page }) => {
   await expect(page.locator("link[hreflang]")).toHaveCount(0);
   await expect(
     page.locator('meta[property="og:image"]').first(),
-  ).toHaveAttribute("content", `${siteUrl}/assets/images/og-image.png`);
+  ).toHaveAttribute("content", `${siteUrl}/images/home/og-image.png`);
 
   const graph = JSON.parse(
     (await page.locator('script[type="application/ld+json"]').textContent())!,

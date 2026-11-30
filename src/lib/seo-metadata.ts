@@ -11,9 +11,9 @@ import { locales } from "@/features/i18n/locales";
 const pageUrl = `${siteUrl}/`;
 const siteName = site.name;
 const personName = site.name;
-const profileImage = `${siteUrl}/assets/images/achmad-daniel.webp`;
-const ogImage = "/assets/images/og-image.png";
-const ogImageSmall = "/assets/images/og-image-800-600.png";
+const profileImage = `${siteUrl}/images/home/achmad-daniel.webp`;
+const ogImage = "/images/home/og-image.png";
+const ogImageSmall = "/images/home/og-image-800-600.png";
 
 // Set when the page is built, so it moves with every deploy
 const lastModified = process.env.BUILD_DATE;

@@ -99,22 +99,22 @@ export const services = [
   {
     name: "FRONTEND SPECIALIST",
     shots: [
-      { src: "/assets/images/nielcode.webp", place: "left-[2%] top-[6%]" },
-      { src: "/assets/images/nielcode-1.webp", place: "left-[32%] top-[14%]" },
-      { src: "/assets/images/favget-1.webp", place: "right-[2%] top-[11%]" },
-      { src: "/assets/images/nielcode-2.webp", place: "left-[75%] top-[52%]" },
-      { src: "/assets/images/kupass.webp", place: "left-[8%] bottom-[6%]" },
+      { src: "/images/home/nielcode.webp", place: "left-[2%] top-[6%]" },
+      { src: "/images/home/nielcode-1.webp", place: "left-[32%] top-[14%]" },
+      { src: "/images/home/favget-1.webp", place: "right-[2%] top-[11%]" },
+      { src: "/images/home/nielcode-2.webp", place: "left-[75%] top-[52%]" },
+      { src: "/images/home/kupass.webp", place: "left-[8%] bottom-[6%]" },
     ],
   },
   {
     name: "ANDROID ENGINEER",
     shots: [
-      { src: "/assets/images/kunime.webp", place: "left-[6%] top-[30%]" },
-      { src: "/assets/images/kupass.webp", place: "left-[58%] top-[16%]" },
-      { src: "/assets/images/nielcode.webp", place: "right-[3%] top-[8%]" },
-      { src: "/assets/images/favget-2.webp", place: "right-[4%] bottom-[8%]" },
+      { src: "/images/home/kunime.webp", place: "left-[6%] top-[30%]" },
+      { src: "/images/home/kupass.webp", place: "left-[58%] top-[16%]" },
+      { src: "/images/home/nielcode.webp", place: "right-[3%] top-[8%]" },
+      { src: "/images/home/favget-2.webp", place: "right-[4%] bottom-[8%]" },
       {
-        src: "/assets/images/background.webp",
+        src: "/images/home/background.webp",
         place: "left-[24%] bottom-[6%]",
       },
     ],
@@ -122,11 +122,11 @@ export const services = [
   {
     name: "SOFTWARE DEVELOPER",
     shots: [
-      { src: "/assets/images/nielcode-2.webp", place: "left-[14%] top-[5%]" },
-      { src: "/assets/images/background.webp", place: "left-[62%] top-[5%]" },
-      { src: "/assets/images/favget-2.webp", place: "left-[3%] bottom-[8%]" },
-      { src: "/assets/images/favget-1.webp", place: "left-[56%] bottom-[9%]" },
-      { src: "/assets/images/kunime.webp", place: "right-[3%] top-[44%]" },
+      { src: "/images/home/nielcode-2.webp", place: "left-[14%] top-[5%]" },
+      { src: "/images/home/background.webp", place: "left-[62%] top-[5%]" },
+      { src: "/images/home/favget-2.webp", place: "left-[3%] bottom-[8%]" },
+      { src: "/images/home/favget-1.webp", place: "left-[56%] bottom-[9%]" },
+      { src: "/images/home/kunime.webp", place: "right-[3%] top-[44%]" },
     ],
   },
 ];
@@ -134,7 +134,7 @@ export const services = [
 export type Service = (typeof services)[number];
 
 export const aboutMedia = {
-  portrait: "/assets/images/achmad-daniel.webp",
-  video: "/assets/videos/test-video.mp4",
+  portrait: "/images/home/achmad-daniel.webp",
+  video: "/videos/home/test-video.mp4",
   alt: "Achmad Daniel Syahputra",
 };

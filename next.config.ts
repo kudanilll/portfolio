@@ -27,7 +27,7 @@ const nextConfig: NextConfig = {
     ];
   },
   async rewrites() {
-    // Keep published links, share cards and optimizer URLs valid.
+    // Old /assets URLs (shared resume links, cached share cards and image results) keep working after the move.
     return [
       { source: "/assets/images/:file", destination: "/images/home/:file" },
       { source: "/assets/videos/:file", destination: "/videos/home/:file" },

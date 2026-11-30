@@ -33,8 +33,8 @@ export const site = {
   opensInNewTab: "opens in a new tab",
   resumeFormat: "PDF",
   resumeUrls: {
-    en: "/assets/document/Resume%20-%20Achmad%20Daniel%20Syahputra_EN.pdf",
-    id: "/assets/document/Resume%20-%20Achmad%20Daniel%20Syahputra_ID.pdf",
+    en: "/documents/Resume%20-%20Achmad%20Daniel%20Syahputra_EN.pdf",
+    id: "/documents/Resume%20-%20Achmad%20Daniel%20Syahputra_ID.pdf",
   },
   whatsappName: "WhatsApp",
   email,
