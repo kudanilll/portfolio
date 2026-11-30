@@ -1,6 +1,6 @@
-# Hi 👋 Welcome to My Digital Playground
+# Achmad Daniel Syahputra's portfolio
 
-![Portfolio Preview](public/assets/images/og-image.png)
+![Portfolio preview](public/images/home/og-image.png)
 
 ## About This Portfolio
 
@@ -11,16 +11,15 @@ Live at [achmaddaniel.nielcode.com](https://achmaddaniel.nielcode.com), availabl
 
 ## Tech Stack
 
-- **Framework**: Next.js 16 (App Router), React 19
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS v4
-- **Animations**: GSAP (ScrollTrigger), Lenis smooth scroll, and OGL for WebGL effects
-- **i18n**: English and Indonesian on one URL (`/`). `src/proxy.ts` picks the language from a cookie or the browser and rewrites to the prerendered page; the EN/ID switch sets the cookie. Search engines get English.
-- **Deploy**: Vercel
+- Next.js 16 App Router, React 19 and TypeScript 7
+- Tailwind CSS 4 through Turbopack, with Biome for lint and format
+- GSAP, Lenis and OGL for scroll animation and WebGL
+- English and Indonesian at one URL (`/`). `src/proxy.ts` chooses the language from the cookie or browser and defaults to English.
+- Deployed on Vercel
 
 ## Getting Started
 
-> **Requirements:** Node.js 20.9+ and [Bun](https://bun.sh).
+Use Node.js and [Bun](https://bun.sh). The Vercel project runs Node.js 24, and CI uses Bun 1.4.5.
 
 ```bash
 # 1) Install deps
@@ -30,17 +29,26 @@ bun install
 cp .env.example .env
 
 # 3) Start dev server
-bun dev
+bun run dev
 ```
 
 Other scripts:
 
 ```bash
 bun run build     # production build
-bun start         # serve the production build
-bun run lint      # ESLint
-bun run test:e2e  # Playwright tests (run `bunx playwright install chromium` once first)
+bun run start     # serve the production build
+bun run lint      # Biome lint, formatting and import order
+bun run format    # format with Biome
+bun run test:e2e  # Playwright against the production build
 ```
+
+Run `bunx playwright install chromium` once and `bun run build` before running the tests. Git hooks are configured by `bun install`.
+
+## Content and deployment
+
+Both language versions live in `src/data/`. Routes are in `src/app/(frontend)/`, and the common styles and fonts are in `src/common/`. The app serves the existing public media URLs through rewrites to the relocated files.
+
+The live site runs on the existing Vercel project. CI runs Biome, the Next.js build, Playwright and Lighthouse on every pull request.
 
 ### Environment Variables
 
@@ -61,4 +69,4 @@ Want to collaborate or just say hi? I'm always open to interesting conversations
 
 If you find value in my projects, consider [buying me a coffee](https://www.buymeacoffee.com/kudanil)! Your support fuels my passion and helps me continue creating.
 
-Made with ❤️ and ☕ by Achmad Daniel
+Made by Achmad Daniel.

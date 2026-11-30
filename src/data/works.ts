@@ -18,8 +18,8 @@ export const works: Work[] = [
     title: "Nielcode",
     category: "Web platform",
     href: "https://nielcode.com",
-    image: "/assets/images/nielcode-1.webp",
-    hoverImage: "/assets/images/nielcode-2.webp",
+    image: "/images/home/nielcode-1.webp",
+    hoverImage: "/images/home/nielcode-2.webp",
     hoverBackground: "#183d2c",
     description: {
       en: "A platform for hiring website and application development services.",
@@ -31,8 +31,8 @@ export const works: Work[] = [
     title: "Kunime",
     category: "Mobile app",
     href: "https://github.com/kudanilll/kunime",
-    image: "/assets/images/kunime.webp",
-    hoverImage: "/assets/images/background.webp",
+    image: "/images/home/kunime.webp",
+    hoverImage: "/images/home/background.webp",
     hoverBackground: "#24152d",
     description: {
       en: "An anime streaming app made for Indonesian viewers.",
@@ -44,8 +44,8 @@ export const works: Work[] = [
     title: "Kupass",
     category: "Android app",
     href: "https://kupass.nielcode.com",
-    image: "/assets/images/kupass-1.webp",
-    hoverImage: "/assets/images/kupass-2.webp",
+    image: "/images/home/kupass-1.webp",
+    hoverImage: "/images/home/kupass-2.webp",
     hoverBackground: "#182f22",
     description: {
       en: "An open-source password manager built for Android.",
@@ -57,8 +57,8 @@ export const works: Work[] = [
     title: "Favget",
     category: "Backend service",
     href: "https://github.com/kudanilll/favget",
-    image: "/assets/images/favget-1.webp",
-    hoverImage: "/assets/images/favget-2.webp",
+    image: "/images/home/favget-1.webp",
+    hoverImage: "/images/home/favget-2.webp",
     hoverBackground: "#17293b",
     description: {
       en: "A fast favicon delivery service with global caching.",

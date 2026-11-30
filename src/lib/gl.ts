@@ -42,12 +42,24 @@ export function createQuad(
   // The flag alone lets Chrome's software renderer through (SwiftShader,
   // e.g. headless Chrome and PageSpeed), so check the renderer by name too
   const info = context?.getExtension("WEBGL_debug_renderer_info");
-  const name = context && String(context.getParameter(info?.UNMASKED_RENDERER_WEBGL ?? context.RENDERER));
-  if (!context || /swiftshader|llvmpipe|software|basic render/i.test(name ?? "")) {
+  const name =
+    context &&
+    String(
+      context.getParameter(info?.UNMASKED_RENDERER_WEBGL ?? context.RENDERER),
+    );
+  if (
+    !context ||
+    /swiftshader|llvmpipe|software|basic render/i.test(name ?? "")
+  ) {
     throw new Error("No hardware-accelerated WebGL");
   }
 
-  const renderer = new Renderer({ canvas, alpha: true, premultipliedAlpha, dpr });
+  const renderer = new Renderer({
+    canvas,
+    alpha: true,
+    premultipliedAlpha,
+    dpr,
+  });
   const { gl } = renderer;
   const geometry = new Triangle(gl);
   const program = new Program(gl, {

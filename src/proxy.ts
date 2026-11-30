@@ -1,14 +1,16 @@
-import { match } from "@formatjs/intl-localematcher";
-import { NextRequest, NextResponse } from "next/server";
-import Negotiator from "negotiator";
+import type { AppLocale } from "@/features/i18n/locales";
+import type { NextRequest } from "next/server";
 import {
   defaultLocale,
   isLocale,
   localeCookie,
   localeCookieMaxAge,
   locales,
-  type AppLocale,
-} from "@/common/i18n";
+} from "@/features/i18n/locales";
+import { limitWrite } from "@/lib/write-rate-limit";
+import { match } from "@formatjs/intl-localematcher";
+import Negotiator from "negotiator";
+import { NextResponse } from "next/server";
 
 // Normalize legacy tag: 'in' (Old Indonesian) -> 'id'
 function normalizeLangTag(tag: string) {
@@ -39,6 +41,9 @@ function getLocale(request: NextRequest): AppLocale {
 }
 
 export function proxy(request: NextRequest) {
+  const rateLimit = limitWrite(request);
+  if (rateLimit) return rateLimit;
+
   const { pathname } = request.nextUrl;
 
   // Old /en and /id URLs (bookmarks, backlinks, the previous sitemap) move
@@ -77,6 +82,6 @@ export const config = {
   // Skips Next internals and every file with an extension (assets, robots.txt,
   // sitemap.xml, llms.txt, Search Console verification files)
   matcher: [
-    "/((?!api|_next/static|_next/image|assets|favicon.ico|sw.js|.*\\..*).*)",
+    "/((?!_next/static|_next/image|assets|favicon.ico|sw.js|.*\\..*).*)",
   ],
 };
