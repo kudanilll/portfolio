@@ -1,5 +1,5 @@
-import localFont from "next/font/local";
 import { Bebas_Neue } from "next/font/google";
+import localFont from "next/font/local";
 
 const layGrotesk = localFont({
   src: "./fonts/laygrotesk-regular.otf",
@@ -12,4 +12,4 @@ const bebasNeue = Bebas_Neue({
   weight: "400",
 });
 
-export { layGrotesk, bebasNeue };
+export { bebasNeue, layGrotesk };

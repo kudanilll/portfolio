@@ -17,6 +17,7 @@ package-lock.json
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+/.lighthouseci/
 
 # codegraph
 .codegraph/
