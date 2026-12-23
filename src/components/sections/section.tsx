@@ -2,13 +2,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 type SectionName =
-  | "hero"
-  | "works"
-  | "about"
-  | "services"
-  | "expertise"
-  | "showcase"
-  | "quote";
+  "hero" | "works" | "about" | "services" | "expertise" | "showcase" | "quote";
 
 // Pin spacing needs a block parent. The showcase's cards fly over the quote.
 const blockSections: SectionName[] = ["works", "expertise", "quote"];
